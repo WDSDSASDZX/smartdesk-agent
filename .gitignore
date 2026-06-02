@@ -1,0 +1,75 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Local secrets and machine-specific config
+.env
+*.env
+*.secret
+*.token
+*.pem
+*.p12
+*.pfx
+
+# IDE/editor files
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Runtime data, vector stores, uploaded files, logs
+data/
+output/
+downloads/
+
+# Local study/scratch files
+*复现*.py
+*测试.py
+
+# Vendor documentation and bulky/proprietary reference assets
+docs/r20/*.pdf
+docs/tarkbot_robot/*
+!docs/tarkbot_robot/README.md
+
+# Archives and installer packages
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.pack
+*.exe
+*.apk
+
+# Keil/STM32 generated files
+stm32_project/OBJ/
+stm32_project/Objects/
+stm32_project/Listings/
+stm32_project/**/DebugConfig/
+stm32_project/**/*.uvguix.*
+stm32_project/**/*.uvoptx
+stm32_project/**/*.bak
+stm32_project/**/*.dep
+stm32_project/**/*.crf
+stm32_project/**/*.d
+stm32_project/**/*.o
+stm32_project/**/*.axf
+stm32_project/**/*.hex
+stm32_project/**/*.htm
+stm32_project/**/*.lnp
+stm32_project/**/*.map
+stm32_project/**/*.lst
+
+# OS files
+Thumbs.db
+Desktop.ini
