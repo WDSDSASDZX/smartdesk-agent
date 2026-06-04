@@ -122,9 +122,3 @@ python -B scripts\r20_smoke.py STRAFE_LEFT
 打开台灯
 读取环境状态
 ```
-
-## Notes
-
-Runtime data, local vector stores, Keil generated files, vendor PDFs, and vendor
-R20 source packages are intentionally ignored by Git. Keep those files locally
-and commit only the project code and integration notes.
